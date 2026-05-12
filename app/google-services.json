@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "988564454193",
+    "firebase_url": "https://foodora-58f3f-default-rtdb.firebaseio.com",
+    "project_id": "foodora-58f3f",
+    "storage_bucket": "foodora-58f3f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988564454193:android:586c95b2dc12f917814e10",
+        "android_client_info": {
+          "package_name": "com.example.foodora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJwVwxnxhR_3U6c4LgUsOL_dp4sB6jkFo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
